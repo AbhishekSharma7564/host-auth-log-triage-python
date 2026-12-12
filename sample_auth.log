@@ -1,0 +1,15 @@
+Dec 12 14:10:02 lab-ubuntu sshd[1842]: Accepted publickey for admin_ops from 192.168.56.10 port 51204 ssh2: ED25519 SHA256:9xK2pL8mN4vQ7rT1wZ5yB3cD6fH0jM2nP8qR4sT6uV8w
+Dec 12 14:18:11 lab-ubuntu sshd[2109]: Failed password for invalid user deploy from 192.168.56.20 port 44102 ssh2
+Dec 12 14:18:14 lab-ubuntu sshd[2110]: Failed password for invalid user admin from 192.168.56.20 port 44108 ssh2
+Dec 12 14:18:17 lab-ubuntu sshd[2111]: Failed password for invalid user root from 192.168.56.20 port 44115 ssh2
+Dec 12 14:18:20 lab-ubuntu sshd[2112]: Failed password for invalid user ubuntu from 192.168.56.20 port 44121 ssh2
+Dec 12 14:18:24 lab-ubuntu sshd[2113]: Failed password for invalid user test from 192.168.56.20 port 44129 ssh2
+Dec 12 14:18:28 lab-ubuntu sshd[2114]: Failed password for invalid user admin from 192.168.56.20 port 44134 ssh2
+Dec 12 14:18:32 lab-ubuntu sshd[2115]: Failed password for invalid user oracle from 192.168.56.20 port 44140 ssh2
+Dec 12 14:18:36 lab-ubuntu sshd[2116]: Failed password for invalid user admin from 192.168.56.20 port 44146 ssh2
+Dec 12 14:18:40 lab-ubuntu sshd[2117]: Failed password for invalid user postgres from 192.168.56.20 port 44152 ssh2
+Dec 12 14:18:45 lab-ubuntu sshd[2118]: Failed password for invalid user admin from 192.168.56.20 port 44159 ssh2
+Dec 12 14:19:02 lab-ubuntu sshd[2119]: Failed password for invalid user root from 192.168.56.20 port 44170 ssh2
+Dec 12 14:19:18 lab-ubuntu sshd[2120]: Failed password for invalid user admin from 192.168.56.20 port 44184 ssh2
+Dec 12 14:19:40 lab-ubuntu sshd[2121]: Failed password for invalid user support from 192.168.56.20 port 44201 ssh2
+Dec 12 14:20:05 lab-ubuntu sshd[2122]: Failed password for invalid user admin from 192.168.56.20 port 44218 ssh2
